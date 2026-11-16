@@ -1,0 +1,241 @@
+body {
+  background: #F8F9FA;
+  color: #212529;
+  padding: 25px;
+  font-family: sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+}
+nav {
+  display: flex;
+  align-content: inline;
+  justify-content: center;
+}
+header {
+  display: flex;
+  flex-wrap:wrap;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+}
+
+.tdtm {
+  text-align: center;
+  font-size: 45px;
+  font-family: cursive;
+  letter-spacing: 3px;
+  border: 2px solid navy;
+  background: #2B4C7E;
+  color: #E9ECEF;
+  border-radius: 25px;
+  width: 50%;
+}
+
+.def {
+  font-size: 20px;
+  font-family: serif;
+  margin: 5px 5px;
+  text-align: center;
+  border: 2px solid navy;
+  background: #E9ECEF;
+  color: #212529;
+  padding: 5px;
+  border-radius: 10px;
+  width:75%;
+
+}
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100vw;
+}
+
+.todo {
+  text-align: center;
+  font-family: cursive;
+  letter-spacing: 2px;
+  border: 2px solid navy;
+  background: #2B4C7E;
+  color: #E9ECEF;
+  border-radius: 15px;
+  display: flex;
+  padding: 5px 5px;
+}
+
+.todop {
+  text-align: center;
+  border: 2px solid navy;
+  background: #E9ECEF;
+  color: #212529;
+  padding: 5px;
+  font-family: serif;
+  font-size: 20px;
+  border-radius: 10px;
+}
+
+.tm {
+  border: 2px solid navy;
+  background: #2B4C7E;
+  text-align: center;
+  width: 315px;
+  border-radius: 15px;
+  color: #E9ECEF;
+  font-family: cursive;
+  letter-spacing: 2px;
+}
+
+.tmp {
+  text-align: center;
+  border: 2px solid navy;
+  background: #E9ECEF;
+  color: #212529;
+  padding: 5px;
+  font-size: 20px;
+  border-radius: 10px;
+  font-family: serif;
+}
+
+.graph {
+  display: flex;
+  flex-grow: 10px;
+  align-items: center;
+}
+
+table {
+  border: 2px solid navy;
+  background: #2B4C7E;
+  color: #212529;
+  text-align: center;
+  border-collapse: collapse;
+  margin-top: 8px;
+  width: 100%;
+}
+
+th,
+td {
+  border: 1px solid navy;
+  padding: 8px 10px;
+}
+
+label {
+  display: flex;
+  justify-content: inline;
+  color: #212529;
+  font-size: 15px;
+  margin: 10px 10px 10px 10px;
+  border: 2px solid navy;
+  border-radius: 15px;
+  background: lightgreen;
+  width: 135px;
+  padding-left: 8px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+textarea {
+  background: #E9ECEF;
+  color: #212529;
+  border: 3px solid navy;
+  width: 100%;
+  display: flex;
+  justify-content: center;  
+  flex: wrap;
+}
+
+.buttonA {
+  display: flex;
+  border: 2px solid navy;
+  border-radius: 30px;
+  color: white;
+  background: #2B4C7E;
+  width: 50%;
+  text-align: center;
+  justify-content: center;
+  transition: 1s linear;
+}
+
+button {
+  display: flex;
+  border: 1px solid navy;
+  border-radius: 30px;
+  color: white;
+  background: #2B4C7E;
+  flex-wrap: wrap;
+}
+
+button:hover {
+  color: black;
+  background: teal;
+}
+
+button:active {
+  color: white;
+}
+
+footer {
+  text-align: center;
+  border: 2px solid navy;
+  margin-top: 10px;
+  padding: 2px;
+  background: #2B4C7E;
+  border-radius: 15px;
+  color: #212529;
+  width: 100%;
+}
+
+h1.footh {
+  font-size: 20px;
+  border: 2px solid navy;
+  border-radius: 5px;
+  background: #E9ECEF;
+  margin-left: 5px;
+  margin-right: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.footera {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100vw;
+  justify-content: center;
+  text-align: center;
+}
+
+.contact {
+  width: 100%;
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+  flex: wrap;
+  margin-bottom: 25px;
+  width: 100vw;
+}
+
+@media only screen and (min-width: 400px) and (max-width: 750px) {
+    .inputs, .header, .footer {
+     font-size: 0.5em;
+     flex: wrap;
+     display: center;
+     grid-template-columns: auto;
+  }
+}
+@media only screen and (min-width: 751px) and (max-width: 1024px) {
+    .inputs, .header, .footer {
+     font-size: 0.5em;
+     flex: wrap;
+     display: center;
+     grid-template-columns: auto;
+  }
+}
+@media only screen and (min-width: 1025px) and (max-width: 1720px) {
+    .inputs, .header, .footer {
+     font-size: 0.5em;
+     flex: wrap;
+     display: center;
+     grid-template-columns: auto;
+  }
+}
