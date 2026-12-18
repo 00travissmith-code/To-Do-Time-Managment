@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" >
     <link href="./resources/CSS/style.css" rel="stylesheet">
     <script src="https://kit.fontawesome.com/0d596b4574.js" crossorigin="anonymous"></script>
-    <script src="./resources/JS/script.js" defer></script>
+    <script src="./resources/scripts/tm.js" defer></script>
 </head>
 <body>
   <nav>
-    <a href="./todolist.html"><button class="buttonNav">To Do List</button></a>
-     <a href="./index.html"><button class="buttonNav">Back Home</button></a>
+    <a href="./index.html"><button id="nextPage">Back Home</button></a>
+    <a href="./todolist.html"><button id="nextPage">To Do List</button></a>
   </nav>
 <section>
     <header>
@@ -27,29 +27,21 @@
     </p>
 </main>
 <section class="inputs">
-      <textarea class="textinput" name="story" rows="3" cols="20">
-1 to 50 letters long:
-      </textarea>
-      <button class="buttonA" type="button">Enter<i class="fa-solid fa-right-to-bracket" style="color: rgb(177, 151, 252);"></i></button>
-  <table>
+  <form id="tmForm">
+      <input type="text" id="name" name="name" required>
+      <input type="text" id="task" name="task" required>
+      <button id="buttonA" type="submit" value="add to list">add to list</button>
+    </form>
+</button>
+  <table id="tdTable">
     <thread>
      <tr>
-       <th scope="col">Name</th>
        <th scope="col">Tasks</th>
         <th cope="col">Time</th>
       </tr>
     </thread>
-     <tbody>
-      <tr>
-        <th scope="row">Name</th>
-         <td>Task</td>
-          <td>Time</td>
-       </tr>
-        <tr>
-         <th scope="row">Name</th>
-         <td>Task</td>
-          <td>Time</td>
-        </tr>
+     <tbody id="list">
+      
       </tbody>
     </table>
 </section>

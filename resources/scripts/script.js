@@ -1,8 +1,14 @@
-const button = document.querySelectorAll(".buttonNav")
+const pageNav = document.getElementById("buttonNav")
+if (pageNav) {
+    pageNav.addEventListener('click', function() {
+        alert("To The Next Page");
+    });
+}
+const secondPageNav = document.getElementById("buttonTmNav")
 
-button.forEach((btn) => {
-    btn.addEventListener("click", () => {
-        alert("You are now going to the next page!")
-    })
-});
+if (secondPageNav) {
+    secondPageNav.addEventListener('click', function(){
+        alert("To Time Managment");
+    });
+}
 

@@ -96,10 +96,15 @@ main {
   font-family: serif;
 }
 
-.graph {
-  display: flex;
-  flex-grow: 10px;
-  align-items: center;
+#tdTable{
+  height: 150px;
+  width: 75%;
+  font-size: 17px;
+}
+
+form {
+  width: 25%;
+
 }
 
 table {
@@ -107,7 +112,6 @@ table {
   background: #2B4C7E;
   color: #212529;
   text-align: center;
-  border-collapse: collapse;
   margin-top: 8px;
   width: 100%;
 }
@@ -218,7 +222,7 @@ h1.footh {
 @media only screen and (min-width: 400px) and (max-width: 750px) {
     .inputs, .header, .footer {
      font-size: 0.5em;
-     flex: wrap;
+      width: 100%;
      display: center;
      grid-template-columns: auto;
   }
@@ -226,15 +230,15 @@ h1.footh {
 @media only screen and (min-width: 751px) and (max-width: 1024px) {
     .inputs, .header, .footer {
      font-size: 0.5em;
-     flex: wrap;
+      width: 100%;
      display: center;
      grid-template-columns: auto;
   }
 }
-@media only screen and (min-width: 1025px) and (max-width: 1720px) {
+@media only screen and (min-width: 1025px) and (max-width: 3000px) {
     .inputs, .header, .footer {
      font-size: 0.5em;
-     flex: wrap;
+      width: 100%;
      display: center;
      grid-template-columns: auto;
   }

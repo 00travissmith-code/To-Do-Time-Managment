@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" >
     <link href="./resources/CSS/style.css" rel="stylesheet">
     <script src="https://kit.fontawesome.com/0d596b4574.js" crossorigin="anonymous"></script>
-    <script src="./resources/JS/script.js" defer></script>
+    <script src="./resources/scripts/tm.js" defer></script>
 </head>
 <body>
   <nav>
-      <a href="timemanagment.html"><button>Time Managment</button></a>
-      <a href="index.html"><button>Back Home</button></a>
+      <a href="index.html"><button id="nextPage">Back Home</button></a>
+      <a href="timemanagment.html"><button class="nextPageTm">Time Managment</button></a>
   </nav>
   <section>
     <header>
@@ -25,29 +25,20 @@
     <p class="tmp">Under here there is a graph with data and buttons, First you will enter your data in the text area. Secondly you will hit the button to ender your data. And then save and your done.</p>
 </main>
 <section class="inputs">
-      <textarea id="story" name="story" rows="3" cols="20">
-1 to 50 letter long: 
-      </textarea>
-      <button id="buttona" type="button">Enter<i class="fa-solid fa-right-to-bracket" style="color: rgb(177, 151, 252);"></i></button>
-  <table>
+    <form id="tmForm">
+      <input type="text" id="name" name="name" required>
+      <input type="text" id="task" name="task" required>
+      <button id="buttonA" type="submit" value="add to list">add to list</button>
+    </form>
+  <table id="tdTable">
     <thread>
      <tr>
-       <th scope="col">Name</th>
        <th scope="col">Tasks</th>
         <th scope="col">Time</th>
       </tr>
     </thread>
-     <tbody>
-      <tr>
-        <th scope="row">Name</th>
-         <td>Task</td>
-          <td>Time</td>
-       </tr>
-        <tr>
-         <th scope="row">Name</th>
-         <td>Task</td>
-          <td>Time</td>
-        </tr>
+     <tbody id="list">
+    
       </tbody>
     </table>
   </section>
